@@ -6,9 +6,9 @@
     <meta name="color-scheme" content="light" />
     <meta
       name="description"
-      content="Shanmian (闪面) Privacy Policy: information collection, use, sharing, retention, and deletion."
+      content="闪面 (Shanmian) Privacy Policy: information collection, use, sharing, retention, and deletion."
     />
-    <title>Shanmian (闪面) Privacy Policy</title>
+    <title>闪面 (Shanmian) Privacy Policy</title>
     <style>
       :root {
         color-scheme: light;
@@ -144,10 +144,10 @@
   <body>
     <main>
       <header>
-        <h1>Shanmian (闪面) Privacy Policy</h1>
+        <h1>闪面 (Shanmian) Privacy Policy</h1>
         <p class="updated">Effective date: December 15, 2026</p>
         <p>
-          This Privacy Policy applies to the Shanmian (闪面) mobile application
+          This Privacy Policy applies to the 闪面 (Shanmian) mobile application
           and related services. We respect your privacy and process personal
           information only as necessary to provide and protect the service.
         </p>
@@ -176,7 +176,7 @@
       <section>
         <h2>2. Information We Process and Why</h2>
         <p>
-          Shanmian displays user profiles and lets users request an exchange of
+          闪面 displays user profiles and lets users request an exchange of
           WeChat contact details. We process the following information only
           when needed for these functions:
         </p>
@@ -236,6 +236,30 @@
           not extract or process face geometry, face identity, face embeddings,
           or other derived face-data records.
         </p>
+        <h3>Face data collected from your camera</h3>
+        <p>
+          The face data we collect is limited to the image of your face visible
+          in the photo you take and submit in the app. We store that photo as a
+          regular image file only. We do not extract face geometry, create face
+          templates, generate face embeddings, run facial recognition, or use
+          the image for advertising, profiling, or any purpose other than
+          manual moderation and profile display. If the photo is approved,
+          other app users can see it in your profile card in the feed and use
+          that card to decide whether to request a WeChat exchange.
+        </p>
+        <p>
+          The photo file is stored in the Supabase Storage
+          <code>photos</code> bucket, and the related profile record is stored
+          in the Supabase database in the Singapore region. Supabase is our
+          hosting provider and processes the data on our behalf. We do not sell
+          face data and do not share it with other third parties, except when
+          you choose to share your profile through an accepted exchange or when
+          disclosure is required by law. A profile is removed from the feed
+          after 48 hours, and the scheduled cleanup task then deletes expired
+          profiles and photo files. You can delete your face data at any time
+          by choosing “Permanently Delete Account and Profile” in the app. The
+          in-app privacy notice contains the same disclosures.
+        </p>
       </section>
 
       <section>
@@ -247,16 +271,16 @@
             approved profile.
           </li>
           <li>
-            A photo may appear in the feed for up to 48 hours. Expiration from
-            the feed does not automatically delete the photo or profile from
-            the server. Replacing a photo also does not guarantee that the
-            previous photo file is immediately removed.
+            A profile may appear in the feed for up to 48 hours. After that
+            window it is removed from the feed and deleted from the server by a
+            scheduled cleanup task. A replaced photo file is removed by the
+            same task once it is older than 48 hours.
           </li>
           <li>
             Your WeChat ID is not shown to users before an exchange is
             completed. After a request is accepted, both users can see each
             other's WeChat ID in the exchange record. The other user may save
-            or use information outside Shanmian; subsequent processing is
+            or use information outside 闪面; subsequent processing is
             governed by that user and the applicable service.
           </li>
           <li>
@@ -265,8 +289,8 @@
             a public photo URL may be able to access that photo directly. A
             public URL should not be treated as access-restricted or private.
             Do not upload a photo you do not want to be accessible to others.
-            The service provider should verify and assess this configuration
-            before public release.
+            This public-bucket design is a disclosed characteristic of the
+            service, not an access-control guarantee.
           </li>
         </ul>
       </section>
@@ -331,11 +355,11 @@
           <li>
             Profiles and current photos are retained as needed to provide the
             service, until you delete your account or an administrator takes
-            action under the applicable rules. Disappearing from the feed does
-            not mean immediate deletion. When you submit a replacement photo
-            through the app, previous photo files may remain in storage until
-            account deletion or operator cleanup; automatic cleanup of expired
-            or replaced photo files is not currently configured in the backend.
+            action under the applicable rules. Profiles disappear from the feed
+            after 48 hours, and a scheduled cleanup task then deletes expired
+            profiles, photos, and related records. A previous photo file is
+            removed by that cleanup task once it is older than 48 hours. You
+            can also delete your account at any time as described below.
           </li>
           <li>
             To delete your account, open the “Me” page, choose “Permanently
@@ -408,11 +432,8 @@
       </section>
 
       <footer>
-        <p>App: Shanmian (闪面)</p>
-        <p>
-          The service provider's legal name and privacy contact are the
-          information completed in Section 1.
-        </p>
+        <p>App: 闪面 (Shanmian)</p>
+        <p>Service provider: ZhiGangChen. Privacy contact: fashionnonce@gmail.com.</p>
       </footer>
     </main>
   </body>
